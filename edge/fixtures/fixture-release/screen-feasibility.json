@@ -1,0 +1,177 @@
+{
+  "advance_message": "This form can nominate practice targets but cannot resolve a unique weakest domain",
+  "any_witness": false,
+  "candidates": {
+    "D1": {
+      "domain": "D1",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D10": 10,
+        "D11": 10,
+        "D12": 10,
+        "D2": 10,
+        "D3": 10,
+        "D6": 10,
+        "D7": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D10": {
+      "domain": "D10",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D11": 10,
+        "D12": 10,
+        "D2": 10,
+        "D3": 10,
+        "D6": 10,
+        "D7": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D11": {
+      "domain": "D11",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D10": 10,
+        "D12": 10,
+        "D2": 10,
+        "D3": 10,
+        "D6": 10,
+        "D7": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D12": {
+      "domain": "D12",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D10": 10,
+        "D11": 10,
+        "D2": 10,
+        "D3": 10,
+        "D6": 10,
+        "D7": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D2": {
+      "domain": "D2",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D10": 10,
+        "D11": 10,
+        "D12": 10,
+        "D3": 10,
+        "D6": 10,
+        "D7": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D3": {
+      "domain": "D3",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D10": 10,
+        "D11": 10,
+        "D12": 10,
+        "D2": 10,
+        "D6": 10,
+        "D7": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D6": {
+      "domain": "D6",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D10": 10,
+        "D11": 10,
+        "D12": 10,
+        "D2": 10,
+        "D3": 10,
+        "D7": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D7": {
+      "domain": "D7",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D10": 10,
+        "D11": 10,
+        "D12": 10,
+        "D2": 10,
+        "D3": 10,
+        "D6": 10,
+        "D8": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    },
+    "D8": {
+      "domain": "D8",
+      "feasible": false,
+      "min_upper": "142/25",
+      "peer_min_lower_bound": "133/50",
+      "peer_witness_totals": {
+        "D1": 10,
+        "D10": 10,
+        "D11": 10,
+        "D12": 10,
+        "D2": 10,
+        "D3": 10,
+        "D6": 10,
+        "D7": 10
+      },
+      "shortfall": "201/50",
+      "usable_totals": 11,
+      "witness_total": 0
+    }
+  }
+}

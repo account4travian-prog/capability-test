@@ -1,0 +1,31 @@
+# Capability-test edge Worker — intelligence.wardenlog.org
+# Deploy steps are in ../README.md. Nothing here deploys itself.
+name = "captest-edge"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+
+[[routes]]
+pattern = "intelligence.wardenlog.org"
+custom_domain = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[durable_objects.bindings]]
+name = "CAPTEST"
+class_name = "CapTestDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CapTestDO"]
+
+# Required secret (set with: wrangler secret put MACHINE_TOKEN):
+#   MACHINE_TOKEN — the machine-side credential for /admin/* (bundle push,
+#   code issuance, run-record pull). Never a sitter code; never committed.
+# Required-in-production secret (the independent reviewer E-3 release pin, R-3):
+#   MANIFEST_SHA256 — bundle ingest refuses any bundle whose manifest
+#   hash differs, and refuses outright while the pin is unset. Set
+#   with wrangler secret bulk; update it in the same change that
+#   adopts a new release.

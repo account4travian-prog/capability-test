@@ -1,0 +1,4237 @@
+{
+  "domains": {
+    "D1": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D1-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "Square"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D1-R1"
+        },
+        "FX-D1-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "6"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D1-R2"
+        },
+        "FX-D1-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: 'cat' (letter case-insensitive, surrounding whitespace ignored)."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D1-R3"
+        },
+        "FX-D1-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D1-R4"
+        },
+        "FX-D1-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D1-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Fluid & abstract reasoning"
+    },
+    "D10": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D10-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "Stays level"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D10-R1"
+        },
+        "FX-D10-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "It swings open"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D10-R2"
+        },
+        "FX-D10-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: 'round' or 'circle' (letter case-insensitive, surrounding whitespace ignored)."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D10-R3"
+        },
+        "FX-D10-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D10-R4"
+        },
+        "FX-D10-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D10-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Mechanical principles"
+    },
+    "D11": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D11-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "2"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D11-R1"
+        },
+        "FX-D11-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "hello"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D11-R2"
+        },
+        "FX-D11-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: '2' exactly. No units apply; no numeric tolerance applies."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D11-R3"
+        },
+        "FX-D11-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D11-R4"
+        },
+        "FX-D11-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D11-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Digital & code literacy"
+    },
+    "D12": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D12-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "Yes"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D12-R1"
+        },
+        "FX-D12-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "2"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D12-R2"
+        },
+        "FX-D12-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: '5' exactly. No units apply; no numeric tolerance applies."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D12-R3"
+        },
+        "FX-D12-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D12-R4"
+        },
+        "FX-D12-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D12-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Money knowledge & judgment"
+    },
+    "D2": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D2-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "3"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D2-R1"
+        },
+        "FX-D2-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "5 cm"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D2-R2"
+        },
+        "FX-D2-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: '7' exactly. No units apply; no numeric tolerance applies."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D2-R3"
+        },
+        "FX-D2-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D2-R4"
+        },
+        "FX-D2-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D2-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Quantitative"
+    },
+    "D3": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D3-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "Cat"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D3-R1"
+        },
+        "FX-D3-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "On the shelf"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D3-R2"
+        },
+        "FX-D3-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: 'cold' (letter case-insensitive, surrounding whitespace ignored)."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D3-R3"
+        },
+        "FX-D3-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D3-R4"
+        },
+        "FX-D3-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D3-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Verbal & applied literacy"
+    },
+    "D6": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D6-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "Fill the kettle with water"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D6-R1"
+        },
+        "FX-D6-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "Move the picnic indoors"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D6-R2"
+        },
+        "FX-D6-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: '8:30' exactly (surrounding whitespace ignored)."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D6-R3"
+        },
+        "FX-D6-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D6-R4"
+        },
+        "FX-D6-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D6-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Planning judgment"
+    },
+    "D7": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D7-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "12"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D7-R1"
+        },
+        "FX-D7-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "3"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D7-R2"
+        },
+        "FX-D7-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: '4' exactly. No units apply; no numeric tolerance applies."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D7-R3"
+        },
+        "FX-D7-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D7-R4"
+        },
+        "FX-D7-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D7-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Stock-flow & feedback reasoning"
+    },
+    "D8": {
+      "facet": "Fixture items (synthetic — no construct measured)",
+      "items": {
+        "FX-D8-R1": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "Umbrellas"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D8-R1"
+        },
+        "FX-D8-R2": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 20
+                },
+                {
+                  "p2": 40
+                },
+                {
+                  "p2": 60
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "correct_index": 0,
+            "key_text": "It is based on a single example"
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D8-R2"
+        },
+        "FX-D8-R3": {
+          "components": [
+            {
+              "id": "key",
+              "observable_result": "Fixture: full credit not earned on a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p2": 10
+                },
+                {
+                  "p2": 35
+                },
+                {
+                  "p2": 80
+                },
+                {
+                  "p2": 90
+                },
+                {
+                  "p2": 95
+                }
+              ]
+            }
+          ],
+          "key": {
+            "key_spec": "Accepted answer spec: any answer naming light — e.g. 'light', 'sunlight', 'darkness', 'the window' (letter case-insensitive)."
+          },
+          "kind": "binary",
+          "source_candidate_id": "FIXTURE-D8-R3"
+        },
+        "FX-D8-R4": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D8-R4"
+        },
+        "FX-D8-R5": {
+          "components": [
+            {
+              "id": "A",
+              "observable_result": "Fixture: full credit not earned on part A of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            },
+            {
+              "id": "B",
+              "observable_result": "Fixture: full credit not earned on part B of a synthetic item.",
+              "practice_action": "Fixture: no practice action (synthetic item)."
+            }
+          ],
+          "judges": [
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-1",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-2",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            },
+            {
+              "family": "Synthetic fixture panel (not real judge data)",
+              "judge_id": "fixture-judge-3",
+              "rows": [
+                {
+                  "p0": 70,
+                  "p1": 20,
+                  "p2": 10
+                },
+                {
+                  "p0": 50,
+                  "p1": 30,
+                  "p2": 20
+                },
+                {
+                  "p0": 30,
+                  "p1": 35,
+                  "p2": 35
+                },
+                {
+                  "p0": 15,
+                  "p1": 30,
+                  "p2": 55
+                },
+                {
+                  "p0": 5,
+                  "p1": 20,
+                  "p2": 75
+                }
+              ]
+            }
+          ],
+          "key": {},
+          "kind": "two_part",
+          "source_candidate_id": "FIXTURE-D8-R5"
+        }
+      },
+      "r3_descriptor": "Fixture R3 descriptor (synthetic — no construct measured)",
+      "title": "Evidence evaluation & critical thinking"
+    }
+  },
+  "form_id": "battery-fixture",
+  "panel_exceptions": [],
+  "probe_forms": {}
+}

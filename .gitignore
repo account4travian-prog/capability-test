@@ -1,0 +1,20 @@
+# Credentials and local state — never commit
+.env
+.env.*
+*.token
+machine-token
+*secret*
+credentials*
+
+# Python
+__pycache__/
+*.pyc
+
+# Local run/sitting data
+runs/
+sittings/
+fixtures-out/
+
+# OS/editor noise
+.DS_Store
+*.swp

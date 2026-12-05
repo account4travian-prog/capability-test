@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2f5ef">
+<title>Capability Test</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <span class="brand">Capability Test</span>
+    <div id="clock" class="clock" hidden>
+      <span>Time left</span>
+      <span id="clock-value" role="timer"></span>
+    </div>
+    <button id="pause-btn" type="button" class="secondary" hidden>Pause</button>
+  </div>
+</header>
+<main id="app">
+  <div id="connection" class="connection" hidden>
+    <p id="connection-message" role="status"></p>
+    <button id="reconnect" type="button" class="secondary" hidden>Reconnect</button>
+  </div>
+  <section id="view" aria-labelledby="screen-title">
+    <h1 id="screen-title" tabindex="-1">Loading test</h1>
+  </section>
+  <footer id="honour"></footer>
+</main>
+<dialog id="end-dialog" aria-labelledby="end-title" aria-describedby="end-description">
+  <form method="dialog">
+    <h2 id="end-title">End this sitting?</h2>
+    <p id="end-description">Your submitted answers will be kept. Any unfinished items will be recorded as missing.</p>
+    <div class="actions">
+      <button class="secondary" value="cancel" autofocus>Keep working</button>
+      <button class="danger" value="end">End sitting</button>
+    </div>
+  </form>
+</dialog>
+<noscript>Enable JavaScript to use the Capability Test.</noscript>
+</body>
+</html>
